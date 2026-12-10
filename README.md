@@ -120,3 +120,7 @@ This is a learning and portfolio project. Public sample captures are not present
 
 **Sajid Manzoor**, Technical Support Engineer
 [LinkedIn](https://www.linkedin.com/in/sajid-manzoor-730zz)
+
+## Escalation evidence checklist
+
+Record the SIP Call-ID, relevant response codes and capture frame references. For media issues, distinguish signaling success from RTP direction and quality. Redact addresses and credentials before sharing evidence.
