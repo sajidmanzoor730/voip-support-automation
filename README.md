@@ -126,4 +126,4 @@ This is a learning and portfolio project. Public sample captures are not present
 Record the SIP Call-ID, relevant response codes and capture frame references. For media issues, distinguish signaling success from RTP direction and quality. Redact addresses and credentials before sharing evidence.
 
 <!-- Maintenance verification guidance -->
-**Verification checklist:** Compare signaling success with media success; check SIP response codes, RTP direction and packet loss separately. Redact phone numbers and credentials.
+**How to verify:** A successful SIP setup does not establish two-way audio. Compare the expected and observed RTP direction for the same Call-ID and time interval; do not infer packet loss from an absent direction without considering the capture point.
